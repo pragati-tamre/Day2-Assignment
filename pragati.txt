@@ -1,1 +1,4 @@
 Pragati Tamre
+Name: Pragati Tamre
+Enrollment Number :BTAI25O1096
+Today I learned how to use Git and GitHub, create branches, and push changes.
